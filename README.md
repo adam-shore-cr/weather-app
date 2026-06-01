@@ -1,2 +1,2 @@
 # weather-app
-for 6/1 exercise
+for 6/1 bootcamp exercise
