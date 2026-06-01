@@ -15,7 +15,6 @@
   </div>
 
   <script>
-    // Bug #1: Time never updates after initial load
     function showTime() {
       const now = new Date();
       document.getElementById("time").textContent =
@@ -25,6 +24,7 @@
     }
 
     showTime();
+    setInterval(showTime, 1000);
 
     async function getWeather() {
       // San Francisco coordinates
